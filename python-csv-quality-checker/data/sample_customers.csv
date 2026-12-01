@@ -1,0 +1,9 @@
+customer_id,name,age,city,email
+101,Aarav,24,Pune,aarav@example.com
+102,Meera,27,Mumbai,meera@example.com
+103,Rohan,,Nagpur,rohan@example.com
+104,Sana,22,,sana@example.com
+105,Kabir,31,Nashik,kabir@example.com
+106,Diya,29,Pune,diya@example.com
+106,Diya,29,Pune,diya@example.com
+107,Neel,25,Thane,neel@example.com
