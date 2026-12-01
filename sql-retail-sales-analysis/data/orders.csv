@@ -1,0 +1,21 @@
+order_id,customer_id,order_date,product_name,category,quantity,unit_price
+1001,1,2025-01-12,Wireless Mouse,Electronics,2,599
+1002,2,2025-01-18,Notebook,Stationery,5,80
+1003,3,2025-02-04,USB Keyboard,Electronics,1,899
+1004,1,2025-02-15,Water Bottle,Home,2,350
+1005,4,2025-02-20,Notebook,Stationery,10,80
+1006,5,2025-03-07,Desk Lamp,Home,1,1299
+1007,6,2025-03-22,Wireless Mouse,Electronics,1,599
+1008,2,2025-04-03,USB Keyboard,Electronics,2,899
+1009,7,2025-04-10,Water Bottle,Home,3,350
+1010,8,2025-04-19,Notebook,Stationery,4,80
+1011,1,2025-05-11,Desk Lamp,Home,1,1299
+1012,9,2025-05-18,Wireless Mouse,Electronics,2,599
+1013,3,2025-06-02,Water Bottle,Home,1,350
+1014,4,2025-06-16,USB Keyboard,Electronics,1,899
+1015,5,2025-06-25,Notebook,Stationery,6,80
+1016,7,2025-07-04,Desk Lamp,Home,2,1299
+1017,8,2025-07-12,Wireless Mouse,Electronics,1,599
+1018,10,2025-07-21,Notebook,Stationery,3,80
+1019,2,2025-08-09,Water Bottle,Home,2,350
+1020,6,2025-08-17,USB Keyboard,Electronics,1,899
