@@ -1,0 +1,6 @@
+customer_id,customer_name,city,order_count,lifetime_revenue
+7,Kabir Shaikh,Mumbai,2,3648.0
+1,Aarav Sharma,Pune,3,3197.0
+2,Meera Patil,Mumbai,3,2898.0
+5,Vivek Joshi,Nagpur,2,1779.0
+4,Sana Khan,Pune,2,1699.0
