@@ -11,8 +11,7 @@ A beginner-friendly data analysis project that turns raw retail order data into 
 ## Project structure
 ```
 python-sales-performance-analysis/
-├── data/
-│   └── sales.csv
+├── data/sales.csv
 ├── reports/
 │   ├── category_sales.csv
 │   └── monthly_sales.csv
@@ -27,45 +26,36 @@ python-sales-performance-analysis/
 ```
 
 ## Requirements
-- Python 3.9+
-- pandas
-- matplotlib
+Python 3.9+, pandas, and matplotlib.
 
 ## Setup
 ```bash
 python -m venv .venv
 ```
-Activate the environment, then run:
-- Windows: `.venv\\Scripts\\activate`
-- macOS/Linux: `source .venv/bin/activate`
-
-Install dependencies:
+Activate it (Windows: `.venv\\Scripts\\activate`; macOS/Linux: `source .venv/bin/activate`), then:
 ```bash
 pip install -r requirements.txt
 ```
 
-## Run the analysis
+## Run
 From this project directory:
 ```bash
 python -m src.analyze_sales
-```
-The script reads `data/sales.csv`, prints key metrics, and writes reports to `reports/`. It also creates `reports/monthly_revenue.png`.
-
-## Run tests
-```bash
 python -m unittest discover -s tests -v
 ```
+The script reads `data/sales.csv`, prints key metrics, and writes monthly/category CSV reports plus `reports/monthly_revenue.png`.
 
 ## Sample findings
-The included sample dataset contains 12 orders. The checked-in report files show:
-- Total revenue: **₹19,400**
+The included fictional dataset contains 12 orders:
+- Total revenue: **₹26,500**
 - Orders: **12**
-- Average order value: **₹1,616.67**
+- Average order value: **₹2,208.33**
+- Highest-revenue category: **Electronics (₹12,700)**
 
-These are illustrative sample-data results, not real business figures.
+These figures are illustrative, not real business results.
 
 ## Skills demonstrated
-CSV data loading, data cleaning, date handling, pandas aggregation, sorting, visualization, modular Python, and unit testing.
+CSV loading, validation, date handling, pandas aggregation, visualization, modular Python, and unit testing.
 
 ## Possible improvements
 Add a larger real-world dataset, customer-level metrics, interactive filters, or a Streamlit dashboard.
